@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Hugging Face cache
+.cache/
+huggingface_cache/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
